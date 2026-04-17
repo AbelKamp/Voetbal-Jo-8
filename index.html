@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JO8-3 Tactiek</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ─── HEADER ─────────────────────────────────────────────── -->
+<header>
+  <h1>⚽ JO8-3 Tactiek</h1>
+  <p class="subtitle">Formatie: De Piramide (2-2-1) &nbsp;|&nbsp; KNVB 6 tegen 6</p>
+</header>
+
+<!-- ─── TACTIEK ────────────────────────────────────────────── -->
+<section>
+  <h2>De 3 Regels</h2>
+  <div class="regels-grid">
+
+    <div class="regel-kaart">
+      <div class="nummer">1</div>
+      <h3>Bal heb JIJ?</h3>
+      <p>Direct schieten op doel of passen naar een vrije ploeggenoot. Niet blijven staan met de bal!</p>
+    </div>
+
+    <div class="regel-kaart">
+      <div class="nummer">2</div>
+      <h3>Bal heb jij NIET?</h3>
+      <p>Beweeg naar een open plek. Maak je breed! Roep je naam zodat je ploeggenoot jou ziet.</p>
+    </div>
+
+    <div class="regel-kaart">
+      <div class="nummer">3</div>
+      <h3>Verdedigers: NOOIT over de lijn!</h3>
+      <p>V1 en V2 blijven <strong>altijd</strong> op de eigen helft. Middenvelders mogen wisselen, maar nooit tegelijk naar voren.</p>
+    </div>
+
+  </div>
+
+  <div class="tip-box">
+    <strong>Anti-zwerm tip voor de trainer:</strong> Geef je twee verdedigers (V1 &amp; V2) een gekleurde
+    armband of hesje. Zij mogen de middenlijn nooit passeren — ook niet als er een kans is.
+    Dit voorkomt dat iedereen tegelijk aanvalt en de achterkant open staat.
+  </div>
+</section>
+
+<!-- ─── INTERACTIEF VELD ────────────────────────────────────── -->
+<section>
+  <h2>Interactief Veld</h2>
+  <div class="veld-container">
+    <canvas id="veld"></canvas>
+
+    <div class="veld-legenda">
+      <div class="legenda-item">
+        <div class="legenda-bol blauw"></div>
+        <span>Jouw team (K, V1, V2, M1, M2, A)</span>
+      </div>
+      <div class="legenda-item">
+        <div class="legenda-bol rood"></div>
+        <span>Tegenstanders</span>
+      </div>
+      <div class="legenda-item" style="font-style:italic;color:#888;">
+        Sleep spelers naar de gewenste positie
+      </div>
+    </div>
+
+    <div class="veld-knoppen">
+      <button id="btn-reset">↩ Reset posities</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── KNVB REGELS ─────────────────────────────────────────── -->
+<section>
+  <h2>KNVB Regels JO8 (6 tegen 6)</h2>
+  <table class="regels-tabel">
+    <thead>
+      <tr>
+        <th>Onderdeel</th>
+        <th>Regel</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Spelers</td><td>6 tegen 6 (keeper verplicht)</td></tr>
+      <tr><td>Veldgrootte</td><td>42,5 × 30 meter</td></tr>
+      <tr><td>Doelgrootte</td><td>5 × 2 meter</td></tr>
+      <tr><td>Balmaat</td><td>Maat 4</td></tr>
+      <tr><td>Speelduur</td><td>2 × 20 minuten</td></tr>
+      <tr><td>Buitenspel</td><td>Geen buitenspelregel</td></tr>
+      <tr><td>Bal buiten</td><td>Inworp (geen inschop)</td></tr>
+      <tr><td>Penalty</td><td>Vanaf 7 meter</td></tr>
+      <tr><td>Vrije trap</td><td>Tegenstanders minimaal 5 meter afstand</td></tr>
+      <tr><td>Scheidsrechter</td><td>Spelbegeleider op de zijlijn (geen rode/gele kaart)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ─── FORMATIE UITLEG ─────────────────────────────────────── -->
+<section>
+  <h2>Formatie 2-2-1</h2>
+  <table class="regels-tabel">
+    <thead>
+      <tr><th>Positie</th><th>Taak</th><th>Speelzone</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>K</strong> – Keeper</td><td>Verdedigt het doel, geeft opbouwende pass</td><td>Eigen strafschopgebied</td></tr>
+      <tr><td><strong>V1 &amp; V2</strong> – Verdedigers</td><td>Blokken aanvallen, nooit over middellijn</td><td>Eigen helft</td></tr>
+      <tr><td><strong>M1 &amp; M2</strong> – Middenvelders</td><td>Verbinden verdediging en aanval, mogen wisselen maar niet tegelijk naar voren</td><td>Beide helften</td></tr>
+      <tr><td><strong>A</strong> – Aanvaller</td><td>Druk zetten, schieten op doel, breed spelen</td><td>Tegenstander helft</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  JO8-3 &nbsp;|&nbsp; KNVB 6 tegen 6 &nbsp;|&nbsp; Tactiek: De Piramide (2-2-1)
+</footer>
+
+<script src="field.js"></script>
+</body>
+</html>
